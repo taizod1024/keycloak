@@ -13,5 +13,6 @@
   "tags": ["identity", "access-management", "iam", "server"],
   "license": "Apache-2.0",
   "licenseUrl": "https://github.com/keycloak/keycloak/blob/main/LICENSE.txt",
+  "privacyUrl": "https://github.com/taizod1024/keycloak/blob/main/PRIVACY.md",
   "dependencies": ["Microsoft.OpenJDK.21"]
 }

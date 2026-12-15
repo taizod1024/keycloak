@@ -98,6 +98,10 @@ Release artifacts include license and redistribution notice files:
 
 For detailed license information, refer to the [official Keycloak license](https://github.com/keycloak/keycloak/blob/main/LICENSE.txt).
 
+## Privacy and Data Handling
+
+Keycloak can process and persist identity data in a deployment. See the [Privacy and Data Handling statement](https://github.com/taizod1024/keycloak/blob/main/PRIVACY.md) for the data handled, storage and deletion behavior, and deployment-operator responsibilities.
+
 ## Acknowledgements
 
 Thanks to the following projects and communities:
